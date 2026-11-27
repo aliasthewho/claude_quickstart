@@ -1,0 +1,1 @@
+Before each edit, read {target_file} and check that the lines you change are there. If they are not, skip that change. Reply with one line per change: which one, APPLIED or SKIPPED, and one sentence why.

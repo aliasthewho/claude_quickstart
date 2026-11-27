@@ -1,0 +1,5 @@
+You proposed fixes for {target_file}. A reviewer rejected the ones below. {rules}
+
+{listing}
+
+Return a corrected entry only for fix id(s) {ids}, keeping the same id. Every other fix is already decided: do not return it.

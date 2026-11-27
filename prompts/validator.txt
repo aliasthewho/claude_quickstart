@@ -1,0 +1,9 @@
+An engineer inspected {target_file} and proposes the fixes below. You cannot read any file: judge only from what is shown.
+
+{listing}
+
+Give exactly one verdict per fix id:
+- {correct}: the current lines really crash, the replacement fixes it, and for every input that works today the replacement returns exactly the same result (check types too, e.g. bytes or non-string values).
+- {incorrect}: the current lines really crash, but the replacement is wrong, or it changes the result of an input that works today even without a crash. Say what is wrong so the fix can be redone.
+- {not_a_bug}: the current code should stay as it is. Say why in one sentence written for the developer; it will become a code comment.
+Judge only these fixes; do not add new bugs or alternative approaches.

@@ -1,0 +1,12 @@
+[project]
+name = "claude-quickstart"
+version = "0.1.0"
+description = "Three-agent pipeline that reviews and fixes a file, built with the Claude Agent SDK"
+readme = "README.md"
+authors = [
+    { email = "ekimalc@duck.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "claude-agent-sdk>=0.2.187",
+]
